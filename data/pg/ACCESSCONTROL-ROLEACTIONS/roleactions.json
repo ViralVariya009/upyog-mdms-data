@@ -38787,4 +38787,25 @@
       "tenantId": "pg"
     }
 ]
+  {
+    "rolecode": "ND_INGEST_MONITOR",
+    "actionid": 4742,
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "ND_INGEST_MONITOR",
+    "actionid": 4743,
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "ND_INGEST_MONITOR",
+    "actionid": 4744,
+    "tenantId": "pg"
+  },
+  {
+    "rolecode": "ND_INGEST_MONITOR",
+    "actionid": 4745,
+    "tenantId": "pg"
+  }
+  ]
 }
