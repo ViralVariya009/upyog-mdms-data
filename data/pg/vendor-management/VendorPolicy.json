@@ -7,6 +7,8 @@
       "tenantId": "pg",
       "active": true,
       "version": "1",
+      "integrationMode": "NON_FA",
+      "worksOnlyFields": [],
       "codeMode": "TYPED",
       "codeIdName": "works.vendor.code",
       "required": [
@@ -15,7 +17,6 @@
         "vendorType",
         "entityType",
         "status",
-        "integrationMode",
         "contactPerson",
         "vendorMobileNumber",
         "correspondenceAddressLine1",
