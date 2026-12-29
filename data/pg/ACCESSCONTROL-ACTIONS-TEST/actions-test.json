@@ -30640,7 +30640,55 @@
       "serviceCode": "vendor-management",
       "code": "null",
       "path": ""
-    }
+    },
+    {
+      "id": 94010,
+      "name": "Vendor master v2 create",
+      "url": "/vendor-management/api/v2/_create",
+      "displayName": "Vendor master v2 create",
+      "orderNumber": 1,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "vendor-management",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 94011,
+      "name": "Vendor master v2 update",
+      "url": "/vendor-management/api/v2/_update",
+      "displayName": "Vendor master v2 update",
+      "orderNumber": 1,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "vendor-management",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 94012,
+      "name": "Vendor master v2 search",
+      "url": "/vendor-management/api/v2/_search",
+      "displayName": "Vendor master v2 search",
+      "orderNumber": 1,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "vendor-management",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 94013,
+      "name": "Vendor master v2 history",
+      "url": "/vendor-management/api/v2/_history",
+      "displayName": "Vendor master v2 history",
+      "orderNumber": 1,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "vendor-management",
+      "code": "null",
+      "path": ""
+    },
 {
   "id": 4742,
   "name": "National Dashboard: Ingestion Summary",

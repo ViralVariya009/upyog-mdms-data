@@ -38785,8 +38785,79 @@
       "actionid": 94004,
       "actioncode": "",
       "tenantId": "pg"
-    }
-]
+    },
+    {
+      "rolecode": "VENDOR_MAKER",
+      "actionid": 94010,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_MAKER",
+      "actionid": 94011,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_MAKER",
+      "actionid": 94012,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_MAKER",
+      "actionid": 94013,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_APPROVER",
+      "actionid": 94011,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_APPROVER",
+      "actionid": 94012,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_APPROVER",
+      "actionid": 94013,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_ADMIN",
+      "actionid": 94011,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_ADMIN",
+      "actionid": 94012,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_ADMIN",
+      "actionid": 94013,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_VIEWER",
+      "actionid": 94012,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "VENDOR_VIEWER",
+      "actionid": 94013,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
   {
     "rolecode": "ND_INGEST_MONITOR",
     "actionid": 4742,
