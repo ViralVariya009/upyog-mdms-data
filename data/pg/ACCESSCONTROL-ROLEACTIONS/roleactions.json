@@ -38857,8 +38857,7 @@
       "actionid": 94013,
       "actioncode": "",
       "tenantId": "pg"
-    }
-]
+    },
   {
     "rolecode": "ND_INGEST_MONITOR",
     "actionid": 4742,
